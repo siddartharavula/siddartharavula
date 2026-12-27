@@ -1,136 +1,86 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:232323,100:080808&height=165&section=header&text=SIDDARTHA%20RAVULA&fontSize=42&fontColor=F5F5F5&animation=fadeIn&fontAlignY=43&desc=S%20O%20F%20T%20W%20A%20R%20E%20%20%20%20E%20N%20G%20I%20N%20E%20E%20R%20I%20N%20G&descSize=11&descAlignY=67&descColor=999999"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,35:181818,70:570909,100:DC2626&height=200&section=header&text=Siddartha%20Ravula&fontSize=48&fontColor=F5F5F5&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20%20%20%2F%20%20%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=55"/>
 
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2800&pause=1800&color=A3A3A3&center=true&vCenter=true&width=550&height=30&lines=%3E+Building+intelligent+applications_;%3E+Exploring+AI+and+backend+systems_;%3E+Turning+curiosity+into+code_;%3E+Always+learning.+Always+building._"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3000&pause=1500&color=EF4444&center=true&vCenter=true&width=550&height=35&lines=Building+things+that+make+sense.;Exploring+AI+and+Backend+Engineering.;Learning+by+breaking+things.;One+commit+at+a+time."/>
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/siddartha-ravula-a0b934350/">
-<img src="https://img.shields.io/badge/IN-LINKEDIN-181818?style=for-the-badge&labelColor=303030&color=181818"/>
+<img width="23" src="https://cdn.simpleicons.org/linkedin/A3A3A3" alt="LinkedIn"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://leetcode.com/u/siddartha30/">
-<img src="https://img.shields.io/badge/LC-LEETCODE-181818?style=for-the-badge&labelColor=303030&color=181818"/>
+<img width="23" src="https://cdn.simpleicons.org/leetcode/A3A3A3" alt="LeetCode"/>
 </a>
-&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/siddartharavula?tab=repositories">
-<img src="https://img.shields.io/badge/GH-REPOSITORIES-181818?style=for-the-badge&labelColor=303030&color=181818"/>
+<img width="23" src="https://cdn.simpleicons.org/github/A3A3A3" alt="GitHub"/>
 </a>
 
 <br><br>
 
-<sub>17°23′ N &nbsp; / &nbsp; 78°29′ E &nbsp;&nbsp; — &nbsp;&nbsp; HYDERABAD, INDIA</sub>
+<sub>HYDERABAD, INDIA &nbsp;&nbsp; / &nbsp;&nbsp; INFORMATION TECHNOLOGY &nbsp;&nbsp; / &nbsp;&nbsp; GRIET</sub>
 
 </div>
 
 <br>
 
-```console
-siddartha@dev:~$ whoami
-```
+Hey, I'm **Siddartha**.
 
-I'm **Siddartha**, a final-year Information Technology student at GRIET, interested in backend engineering, machine learning and generative AI.
-
-I enjoy taking ideas from a rough sketch to a working application and understanding everything that happens in between.
+A final-year Information Technology student interested in backend engineering, machine learning and generative AI. I enjoy taking ideas from a rough sketch to a working application and understanding everything that happens in between.
 
 Currently exploring how LLMs, retrieval systems and backend architectures work together to build intelligent applications.
 
 <br>
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:333333,50:888888,100:333333&height=1"/>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161616,30:7F1D1D,50:DC2626,70:7F1D1D,100:161616&height=1"/>
 
 <br>
 
-### `01 /` &nbsp; SELECTED WORK
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1&pause=10000&color=EF4444&vCenter=true&repeat=false&width=450&height=40&lines=%2F%2F+SELECTED+WORK" alt="Selected Work"/>
 
-<sub>A collection of things I've built, problems I've explored and ideas I've experimented with.</sub>
+<sub>Things I've built, problems I've explored and ideas I've experimented with.</sub>
 
-<br>
+<br><br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 &nbsp; / &nbsp; [elevAIte ↗](https://github.com/siddartharavula/elevAIte)
 
-<img src="https://img.shields.io/badge/01-ARTIFICIAL_INTELLIGENCE-191919?style=flat-square&labelColor=444444"/>
+<sub>ARTIFICIAL INTELLIGENCE &nbsp; · &nbsp; RETRIEVAL AUGMENTED GENERATION</sub>
 
-<h2>elevAIte</h2>
+An AI-powered performance tracking platform that transforms everyday work logs into searchable knowledge and meaningful insights.
 
-<sub>INTELLIGENT PERFORMANCE TRACKING</sub>
-
-<br>
-
-An AI-powered platform that transforms everyday work logs into searchable knowledge and meaningful insights.
+*What did I accomplish over the last three months?*
 
 Ask questions about previous accomplishments, daily contributions and professional progress using natural language.
 
-<br>
-
-<img src="https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-252525?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-252525?style=flat-square"/>
-<img src="https://img.shields.io/badge/MERN-252525?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/siddartharavula/elevAIte">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_↗-E5E5E5?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<br><br>
-
-</td>
-
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/02-MACHINE_LEARNING-191919?style=flat-square&labelColor=444444"/>
-
-<h2>SmartBore</h2>
-
-<sub>GROUNDWATER PREDICTION SYSTEM</sub>
+<sub>Python &nbsp; / &nbsp; LangChain &nbsp; / &nbsp; RAG &nbsp; / &nbsp; MERN &nbsp; / &nbsp; LLMs</sub>
 
 <br>
+
+[View source ↗](https://github.com/siddartharavula/elevAIte)
+
+<br>
+
+### 02 &nbsp; / &nbsp; [SmartBore ↗](https://github.com/siddartharavula/Smart-Bore)
+
+<sub>MACHINE LEARNING &nbsp; · &nbsp; PREDICTIVE ANALYTICS</sub>
 
 A machine learning-based decision support system that estimates groundwater availability and potential drilling depth.
 
 An exploration of how geographical and environmental data can support better drilling decisions.
 
-<br>
-
-<img src="https://img.shields.io/badge/Python-252525?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit_Learn-252525?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-252525?style=flat-square&logo=flask&logoColor=white"/>
-
-<br><br>
-
-<a href="https://github.com/siddartharavula/Smart-Bore">
-<img src="https://img.shields.io/badge/SOURCE_↗-E5E5E5?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="https://smartboreprototype.vercel.app/">
-<img src="https://img.shields.io/badge/DEMO_↗-252525?style=for-the-badge"/>
-</a>
-
-<br><br>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/03-FULL_STACK-191919?style=flat-square&labelColor=444444"/>
-
-<h2>beforeSHOW</h2>
-
-<sub>MOVIE DISCOVERY & REVIEWS</sub>
+<sub>Python &nbsp; / &nbsp; Scikit-learn &nbsp; / &nbsp; Random Forest &nbsp; / &nbsp; Flask &nbsp; / &nbsp; React</sub>
 
 <br>
+
+[View source ↗](https://github.com/siddartharavula/Smart-Bore) &nbsp;&nbsp;&nbsp; [Live demo ↗](https://smartboreprototype.vercel.app/)
+
+<br>
+
+### 03 &nbsp; / &nbsp; [beforeSHOW ↗](https://github.com/siddartharavula/beforeSHOW)
+
+<sub>FULL STACK &nbsp; · &nbsp; MOVIE DISCOVERY & REVIEWS</sub>
 
 A movie discovery and review platform built around a simple question.
 
@@ -138,62 +88,29 @@ A movie discovery and review platform built around a simple question.
 
 Explore movies, share opinions and discover what others think before booking a ticket.
 
-<br>
-
-<img src="https://img.shields.io/badge/React-252525?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-252525?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-252525?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-252525?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/siddartharavula/beforeSHOW">
-<img src="https://img.shields.io/badge/SOURCE_↗-E5E5E5?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="https://before-show.vercel.app/">
-<img src="https://img.shields.io/badge/DEMO_↗-252525?style=for-the-badge"/>
-</a>
-
-<br><br>
-
-</td>
-
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-DEVELOPER_TOOLS-191919?style=flat-square&labelColor=444444"/>
-
-<h2>YouChallengeDSA</h2>
-
-<sub>STRUCTURED CODING PRACTICE</sub>
+<sub>React &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express &nbsp; / &nbsp; MongoDB &nbsp; / &nbsp; JWT</sub>
 
 <br>
+
+[View source ↗](https://github.com/siddartharavula/beforeSHOW) &nbsp;&nbsp;&nbsp; [Live demo ↗](https://before-show.vercel.app/)
+
+<br>
+
+### 04 &nbsp; / &nbsp; [YouChallengeDSA ↗](https://github.com/siddartharavula/YouChallengeDSA)
+
+<sub>DEVELOPER TOOLS &nbsp; · &nbsp; STRUCTURED CODING PRACTICE</sub>
 
 A coding practice platform designed to help developers build consistency through structured challenges.
 
 Includes curated DSA and SQL problems, progress tracking and 15, 30 and 45-day learning challenges.
 
-<br>
-
-<img src="https://img.shields.io/badge/React-252525?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-252525?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-252525?style=flat-square&logo=mongodb&logoColor=white"/>
-
-<br><br>
-
-<a href="https://github.com/siddartharavula/YouChallengeDSA">
-<img src="https://img.shields.io/badge/SOURCE_↗-E5E5E5?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-<a href="https://you-challenge-dsa.vercel.app/">
-<img src="https://img.shields.io/badge/DEMO_↗-252525?style=for-the-badge"/>
-</a>
-
-<br><br>
-
-</td>
-</tr>
-</table>
+<sub>React &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express &nbsp; / &nbsp; MongoDB &nbsp; / &nbsp; Tailwind</sub>
 
 <br>
+
+[View source ↗](https://github.com/siddartharavula/YouChallengeDSA) &nbsp;&nbsp;&nbsp; [Live demo ↗](https://you-challenge-dsa.vercel.app/)
+
+<br><br>
 
 <div align="center">
 
@@ -202,234 +119,155 @@ Includes curated DSA and SQL problems, progress tracking and 15, 30 and 45-day l
 <br><br>
 
 <a href="https://github.com/siddartharavula?tab=repositories">
-<img src="https://img.shields.io/badge/＋_EXPLORE_ALL_REPOSITORIES_↗-202020?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=1&pause=10000&color=EF4444&center=true&vCenter=true&repeat=false&width=350&height=35&lines=EXPLORE+ALL+REPOSITORIES+%E2%86%97" alt="Explore All Repositories"/>
 </a>
 
 </div>
 
-<br><br>
+<br>
 
-### `02 /` &nbsp; TECHNOLOGY STACK
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161616,30:7F1D1D,50:DC2626,70:7F1D1D,100:161616&height=1"/>
 
 <br>
 
-<table>
-<tr>
-<td width="24%">
-
-<sub>01 — LANGUAGES</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/Python-1C1C1C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-1C1C1C?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-1C1C1C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-1C1C1C?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-1C1C1C?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<sub>02 — BACKEND</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/FastAPI-1C1C1C?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-1C1C1C?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-1C1C1C?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-1C1C1C?style=for-the-badge&logo=express&logoColor=white"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<sub>03 — AI / ML</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit_Learn-1C1C1C?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-1C1C1C?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-1C1C1C?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-1C1C1C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-1C1C1C?style=for-the-badge"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<sub>04 — FRONTEND</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/React-1C1C1C?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind-1C1C1C?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML-1C1C1C?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS-1C1C1C?style=for-the-badge&logo=css&logoColor=white"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<sub>05 — DATABASES</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/MongoDB-1C1C1C?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-1C1C1C?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-1C1C1C?style=for-the-badge"/>
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<sub>06 — TOOLING</sub>
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/Git-1C1C1C?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-1C1C1C?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-1C1C1C?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-1C1C1C?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-1C1C1C?style=for-the-badge&logo=render&logoColor=white"/>
-
-</td>
-</tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1&pause=10000&color=EF4444&vCenter=true&repeat=false&width=450&height=40&lines=%2F%2F+TECHNOLOGY+STACK" alt="Technology Stack"/>
 
 <br>
 
-### `03 /` &nbsp; CURRENT FOCUS
+#### Languages
 
-```yaml
-system:
-  status: learning
-  primary_language: Python
+<p>
+<img src="https://cdn.simpleicons.org/python/A3A3A3" width="30" alt="Python"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/openjdk/A3A3A3" width="30" alt="Java"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/c/A3A3A3" width="30" alt="C"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/javascript/A3A3A3" width="30" alt="JavaScript"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mysql/A3A3A3" width="30" alt="SQL"/>
+</p>
 
-engineering:
-  backend: FastAPI, REST APIs, System Design
-  intelligence: LLMs, RAG, AI Agents
-  retrieval: Embeddings, Vector Databases
-  fundamentals: DSA, OOP, DBMS, OS, Networks
-
-currently_building:
-  - Conversational AI applications
-  - Context-aware retrieval systems
-  - Personal projects that solve everyday problems
-```
+<sub>Python &nbsp; · &nbsp; Java &nbsp; · &nbsp; C &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; SQL</sub>
 
 <br>
 
-### `04 /` &nbsp; GITHUB TELEMETRY
+#### Backend Engineering
 
-<div align="center">
+<p>
+<img src="https://cdn.simpleicons.org/fastapi/DC2626" width="30" alt="FastAPI"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/flask/DC2626" width="30" alt="Flask"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/nodedotjs/DC2626" width="30" alt="Node.js"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/express/DC2626" width="30" alt="Express"/>
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=siddartharavula&show_icons=true&hide_border=true&bg_color=101010&title_color=EDEDED&icon_color=888888&text_color=A3A3A3&rank_icon=github&border_radius=0&hide_title=true"/>
+<sub>FastAPI &nbsp; · &nbsp; Flask &nbsp; · &nbsp; Node.js &nbsp; · &nbsp; Express.js &nbsp; · &nbsp; REST APIs</sub>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=siddartharavula&hide_border=true&background=101010&stroke=303030&ring=999999&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=AAAAAA&sideLabels=AAAAAA&dates=777777&border_radius=0"/>
+<br>
+
+#### Artificial Intelligence & Machine Learning
+
+<p>
+<img src="https://cdn.simpleicons.org/langchain/A3A3A3" width="30" alt="LangChain"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/scikitlearn/A3A3A3" width="30" alt="Scikit-learn"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/numpy/A3A3A3" width="30" alt="NumPy"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/pandas/A3A3A3" width="30" alt="Pandas"/>
+</p>
+
+<sub>LangChain &nbsp; · &nbsp; RAG &nbsp; · &nbsp; LLMs &nbsp; · &nbsp; Scikit-learn &nbsp; · &nbsp; NumPy &nbsp; · &nbsp; Pandas</sub>
+
+<br>
+
+#### Frontend Development
+
+<p>
+<img src="https://cdn.simpleicons.org/react/DC2626" width="30" alt="React"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/tailwindcss/DC2626" width="30" alt="Tailwind CSS"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/html5/DC2626" width="30" alt="HTML"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/css/DC2626" width="30" alt="CSS"/>
+</p>
+
+<sub>React.js &nbsp; · &nbsp; Tailwind CSS &nbsp; · &nbsp; HTML &nbsp; · &nbsp; CSS</sub>
+
+<br>
+
+#### Databases
+
+<p>
+<img src="https://cdn.simpleicons.org/mongodb/A3A3A3" width="30" alt="MongoDB"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mysql/A3A3A3" width="30" alt="MySQL"/>
+</p>
+
+<sub>MongoDB &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; ChromaDB</sub>
+
+<br>
+
+#### Tools & Platforms
+
+<p>
+<img src="https://cdn.simpleicons.org/git/DC2626" width="30" alt="Git"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/github/DC2626" width="30" alt="GitHub"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postman/DC2626" width="30" alt="Postman"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vercel/DC2626" width="30" alt="Vercel"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/render/DC2626" width="30" alt="Render"/>
+</p>
+
+<sub>Git &nbsp; · &nbsp; GitHub &nbsp; · &nbsp; Postman &nbsp; · &nbsp; Vercel &nbsp; · &nbsp; Render</sub>
 
 <br><br>
 
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=siddartharavula&bg_color=101010&color=888888&line=BBBBBB&point=FFFFFF&area=true&area_color=555555&hide_border=true&radius=0&hide_title=true"/>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161616,30:7F1D1D,50:DC2626,70:7F1D1D,100:161616&height=1"/>
 
 <br>
 
-<details>
-<summary><b>＋ &nbsp; Competitive Programming</b></summary>
-
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1&pause=10000&color=EF4444&vCenter=true&repeat=false&width=450&height=40&lines=%2F%2F+PROBLEM+SOLVING" alt="Problem Solving"/>
 
 <div align="center">
+
+<br>
 
 <a href="https://leetcode.com/u/siddartha30/">
-<img width="75%" src="https://leetcard.jacoblin.cool/siddartha30?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0"/>
+<img width="28" src="https://cdn.simpleicons.org/leetcode/DC2626" alt="LeetCode"/>
 </a>
+
+<h3>LeetCode</h3>
+
+<sub>@siddartha30</sub>
 
 <br><br>
 
 <a href="https://leetcode.com/u/siddartha30/">
-<img src="https://img.shields.io/badge/LeetCode-191919?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img width="80%" src="https://leetcard.jacoblin.cool/siddartha30?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=16" alt="Siddartha's LeetCode Statistics"/>
 </a>
-<a href="https://codeforces.com/profile/siddartha_ravula">
-<img src="https://img.shields.io/badge/Codeforces-191919?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-<a href="https://www.codechef.com/users/siddartha30">
-<img src="https://img.shields.io/badge/CodeChef-191919?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-<a href="https://hive.smartinterviews.in/profile/siddartharavula">
-<img src="https://img.shields.io/badge/Smart_Interviews-191919?style=for-the-badge"/>
-</a>
+
+<br><br>
+
+[View LeetCode Profile ↗](https://leetcode.com/u/siddartha30/)
 
 </div>
-
-</details>
-
-<br>
-
-<details>
-<summary><b>＋ &nbsp; A little more about me</b></summary>
-
-<br>
-
-I started programming with Python and DSA, moved into full-stack development and eventually found myself curious about artificial intelligence.
-
-The more I learn, the more I realise how much happens behind a simple interface.
-
-I enjoy understanding those details, experimenting with new technologies and occasionally spending three hours fixing something that needed a one-line change.
-
-Outside of programming, I'm a cricket enthusiast and a loyal CSK supporter.
-
-</details>
 
 <br><br>
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:333333,50:888888,100:333333&height=1"/>
-
-<br><br>
-
-<sub>05 &nbsp; / &nbsp; ESTABLISH CONNECTION</sub>
-
-### Have something interesting in mind?
-
-<sub>Open to software engineering opportunities, collaborations and conversations about technology.</sub>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/siddartha-ravula-a0b934350/">
-<img src="https://img.shields.io/badge/CONNECT_WITH_ME_↗-E5E5E5?style=for-the-badge&logo=linkedin&logoColor=black"/>
-</a>
-
-<br><br><br>
-
-<img src="https://komarev.com/ghpvc/?username=siddartharavula&label=PROFILE+VIEWS&color=252525&style=flat-square"/>
-
-<br><br>
 
 <sub>DESIGNED BY SIDDARTHA &nbsp; / &nbsp; ALWAYS A WORK IN PROGRESS.</sub>
 
-<br><br>
+<br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:333333,100:080808&height=5"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,30:570909,65:181818,100:080808&height=110&section=footer"/>
 
 </div>
