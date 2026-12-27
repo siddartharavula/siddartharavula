@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Siddartha Ravula — AIML and FullStack Engineer"/>
+<img src="./assets/banner.png" width="100%" alt="Siddartha Ravula — AI/ML & FullStack Engineer"/>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1800&color=E63946&center=true&vCenter=true&width=550&height=30&lines=Exploring+systems.+Building+intelligence.;Curious+about+code+and+the+cosmos.;Always+learning.+Always+building."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=300&size=15&duration=3200&pause=1800&color=D6B894&center=true&vCenter=true&width=600&height=35&lines=Exploring+the+intersection+of+AI+and+Software.;Building+things+that+make+sense.;Curious+about+code+and+the+cosmos.;One+commit+at+a+time." alt="Introduction"/>
 
 <br><br>
 
-[LinkedIn](https://www.linkedin.com/in/siddartha-ravula-a0b934350/) &nbsp; ✧ &nbsp; [LeetCode](https://leetcode.com/u/siddartha30/) &nbsp; ✧ &nbsp; [Repositories](https://github.com/siddartharavula?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/siddartha-ravula-a0b934350/) &nbsp;&nbsp; ✦ &nbsp;&nbsp; [LeetCode](https://leetcode.com/u/siddartha30/) &nbsp;&nbsp; ✦ &nbsp;&nbsp; [Repositories](https://github.com/siddartharavula?tab=repositories)
 
-<sub>17°23′ N &nbsp; / &nbsp; 78°29′ E &nbsp; — &nbsp; HYDERABAD, INDIA</sub>
+<br>
+
+<sub>17°23′ N &nbsp; / &nbsp; 78°29′ E &nbsp;&nbsp; · &nbsp;&nbsp; HYDERABAD, INDIA &nbsp;&nbsp; · &nbsp;&nbsp; EARTH</sub>
 
 </div>
 
@@ -20,51 +22,67 @@ Hey, I'm **Siddartha**.
 
 A final-year Information Technology student at GRIET, interested in backend engineering, machine learning and generative AI.
 
-I enjoy taking ideas from a rough sketch to a working application and understanding everything that happens in between.
+I enjoy taking ideas from a rough sketch to a working application and understanding everything that happens in between. Currently exploring LLMs, retrieval systems and intelligent backend architectures.
 
-Beyond programming, I'm fascinated by space, planets and the sheer scale of the universe.
-
-<br>
-
-## ☄ &nbsp; Selected Work
-
-<sub>Things I've built, problems I've explored and ideas I've experimented with.</sub>
+Outside of programming, I'm fascinated by space, planets and the sheer scale of the universe.
 
 <br>
 
-### [elevAIte ↗](https://github.com/siddartharavula/elevAIte)
+<div align="center">
 
-<sub>01 &nbsp; / &nbsp; ARTIFICIAL INTELLIGENCE &nbsp; · &nbsp; RAG</sub>
+<sub>✧ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✧</sub>
 
-An AI-powered performance tracking platform that transforms everyday work logs into searchable knowledge and meaningful insights.
+</div>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=21&duration=1&pause=10000&color=D6B894&vCenter=true&repeat=false&width=500&height=45&lines=S+E+L+E+C+T+E+D+++W+O+R+K" alt="Selected Work"/>
+
+<sub>01 &nbsp; / &nbsp; A collection of things I've built and problems I've explored.</sub>
+
+<br><br>
+
+### ◈ &nbsp; [elevAIte](https://github.com/siddartharavula/elevAIte)
+
+<sub>ARTIFICIAL INTELLIGENCE &nbsp; · &nbsp; RETRIEVAL AUGMENTED GENERATION</sub>
+
+An AI-powered employee performance tracking platform that transforms everyday work logs into searchable knowledge and meaningful insights.
 
 *What did I accomplish over the last three months?*
 
 Ask questions about previous accomplishments, daily contributions and professional progress using natural language.
 
-**Python · LangChain · RAG · MERN · LLMs**
-
-[Source Code ↗](https://github.com/siddartharavula/elevAIte)
+<sub>Python &nbsp; / &nbsp; LangChain &nbsp; / &nbsp; RAG &nbsp; / &nbsp; MERN &nbsp; / &nbsp; LLMs</sub>
 
 <br>
 
-### [SmartBore ↗](https://github.com/siddartharavula/Smart-Bore)
+[Explore repository ↗](https://github.com/siddartharavula/elevAIte)
 
-<sub>02 &nbsp; / &nbsp; MACHINE LEARNING &nbsp; · &nbsp; PREDICTIVE ANALYTICS</sub>
+<br>
+
+---
+
+### ◈ &nbsp; [SmartBore](https://github.com/siddartharavula/Smart-Bore)
+
+<sub>MACHINE LEARNING &nbsp; · &nbsp; PREDICTIVE ANALYTICS</sub>
 
 A machine learning-based decision support system that estimates groundwater availability and potential drilling depth using geographical and environmental data.
 
-An attempt to bring data-driven decision-making into a real-world problem.
+An exploration of how historical borewell records and machine learning can support better drilling decisions.
 
-**Python · Scikit-learn · Random Forest · Flask · React**
-
-[Source Code ↗](https://github.com/siddartharavula/Smart-Bore) &nbsp;&nbsp; / &nbsp;&nbsp; [Live Demo ↗](https://smartboreprototype.vercel.app/)
+<sub>Python &nbsp; / &nbsp; Scikit-learn &nbsp; / &nbsp; Random Forest &nbsp; / &nbsp; Flask &nbsp; / &nbsp; React</sub>
 
 <br>
 
-### [beforeSHOW ↗](https://github.com/siddartharavula/beforeSHOW)
+[Explore repository ↗](https://github.com/siddartharavula/Smart-Bore) &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; [Live demo ↗](https://smartboreprototype.vercel.app/)
 
-<sub>03 &nbsp; / &nbsp; FULL STACK &nbsp; · &nbsp; ENTERTAINMENT</sub>
+<br>
+
+---
+
+### ◈ &nbsp; [beforeSHOW](https://github.com/siddartharavula/beforeSHOW)
+
+<sub>FULL STACK DEVELOPMENT &nbsp; · &nbsp; ENTERTAINMENT</sub>
 
 A movie discovery and review platform built around a simple question.
 
@@ -72,43 +90,55 @@ A movie discovery and review platform built around a simple question.
 
 Explore movies, share opinions and discover what others think before booking a ticket.
 
-**React · Node.js · Express · MongoDB · JWT**
-
-[Source Code ↗](https://github.com/siddartharavula/beforeSHOW) &nbsp;&nbsp; / &nbsp;&nbsp; [Live Demo ↗](https://before-show.vercel.app/)
+<sub>React &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express &nbsp; / &nbsp; MongoDB &nbsp; / &nbsp; JWT</sub>
 
 <br>
 
-### [YouChallengeDSA ↗](https://github.com/siddartharavula/YouChallengeDSA)
+[Explore repository ↗](https://github.com/siddartharavula/beforeSHOW) &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; [Live demo ↗](https://before-show.vercel.app/)
 
-<sub>04 &nbsp; / &nbsp; DEVELOPER TOOLS &nbsp; · &nbsp; EDUCATION</sub>
+<br>
 
-A structured coding practice platform designed to help developers stay consistent with DSA and SQL preparation.
+---
+
+### ◈ &nbsp; [YouChallengeDSA](https://github.com/siddartharavula/YouChallengeDSA)
+
+<sub>FULL STACK DEVELOPMENT &nbsp; · &nbsp; DEVELOPER TOOLS</sub>
+
+A structured coding practice platform designed to help developers build consistency with DSA and SQL preparation.
 
 Features curated problems, progress tracking and 15, 30 and 45-day coding challenges.
 
-**React · Express · MongoDB · Tailwind CSS**
-
-[Source Code ↗](https://github.com/siddartharavula/YouChallengeDSA) &nbsp;&nbsp; / &nbsp;&nbsp; [Live Demo ↗](https://you-challenge-dsa.vercel.app/)
+<sub>React &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express &nbsp; / &nbsp; MongoDB &nbsp; / &nbsp; Tailwind CSS</sub>
 
 <br>
+
+[Explore repository ↗](https://github.com/siddartharavula/YouChallengeDSA) &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; [Live demo ↗](https://you-challenge-dsa.vercel.app/)
+
+<br><br>
 
 <div align="center">
 
-✧ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ✧
+<sub>More projects, experiments and ideas in progress.</sub>
 
-<br>
+<br><br>
 
-More projects, experiments and unfinished ideas live here.
+<a href="https://github.com/siddartharavula?tab=repositories">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=1&pause=10000&color=D6B894&center=true&vCenter=true&repeat=false&width=400&height=35&lines=EXPLORE+ALL+REPOSITORIES+%E2%86%97" alt="Explore all repositories"/>
+</a>
 
-**[Explore all repositories ↗](https://github.com/siddartharavula?tab=repositories)**
+<br><br>
+
+<sub>✧ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✧</sub>
 
 </div>
 
 <br>
 
-## ⚙ &nbsp; Technology Stack
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=21&duration=1&pause=10000&color=D6B894&vCenter=true&repeat=false&width=500&height=45&lines=T+E+C+H+N+O+L+O+G+Y" alt="Technology"/>
 
-<br>
+<sub>02 &nbsp; / &nbsp; Languages, frameworks and tools I work with.</sub>
+
+<br><br>
 
 <div align="center">
 
@@ -116,15 +146,15 @@ More projects, experiments and unfinished ideas live here.
 
 <br><br>
 
-<img src="https://cdn.simpleicons.org/python/A3A3A3" width="32" alt="Python"/>
+<img src="https://cdn.simpleicons.org/python/D6B894" width="34" alt="Python"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/openjdk/A3A3A3" width="32" alt="Java"/>
+<img src="https://cdn.simpleicons.org/openjdk/D6B894" width="34" alt="Java"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/c/A3A3A3" width="32" alt="C"/>
+<img src="https://cdn.simpleicons.org/c/D6B894" width="34" alt="C"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/javascript/A3A3A3" width="32" alt="JavaScript"/>
+<img src="https://cdn.simpleicons.org/javascript/D6B894" width="34" alt="JavaScript"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mysql/A3A3A3" width="32" alt="SQL"/>
+<img src="https://cdn.simpleicons.org/mysql/D6B894" width="34" alt="SQL"/>
 
 <br><br>
 
@@ -136,13 +166,13 @@ More projects, experiments and unfinished ideas live here.
 
 <br><br>
 
-<img src="https://cdn.simpleicons.org/fastapi/E63946" width="32" alt="FastAPI"/>
+<img src="https://cdn.simpleicons.org/fastapi/C4C0BA" width="34" alt="FastAPI"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/flask/E63946" width="32" alt="Flask"/>
+<img src="https://cdn.simpleicons.org/flask/C4C0BA" width="34" alt="Flask"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/nodedotjs/E63946" width="32" alt="Node.js"/>
+<img src="https://cdn.simpleicons.org/nodedotjs/C4C0BA" width="34" alt="Node.js"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/express/E63946" width="32" alt="Express"/>
+<img src="https://cdn.simpleicons.org/express/C4C0BA" width="34" alt="Express.js"/>
 
 <br><br>
 
@@ -154,13 +184,13 @@ More projects, experiments and unfinished ideas live here.
 
 <br><br>
 
-<img src="https://cdn.simpleicons.org/langchain/A3A3A3" width="32" alt="LangChain"/>
+<img src="https://cdn.simpleicons.org/langchain/D6B894" width="34" alt="LangChain"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/scikitlearn/A3A3A3" width="32" alt="Scikit-learn"/>
+<img src="https://cdn.simpleicons.org/scikitlearn/D6B894" width="34" alt="Scikit-learn"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/numpy/A3A3A3" width="32" alt="NumPy"/>
+<img src="https://cdn.simpleicons.org/numpy/D6B894" width="34" alt="NumPy"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/pandas/A3A3A3" width="32" alt="Pandas"/>
+<img src="https://cdn.simpleicons.org/pandas/D6B894" width="34" alt="Pandas"/>
 
 <br><br>
 
@@ -172,13 +202,13 @@ More projects, experiments and unfinished ideas live here.
 
 <br><br>
 
-<img src="https://cdn.simpleicons.org/react/E63946" width="32" alt="React"/>
+<img src="https://cdn.simpleicons.org/react/C4C0BA" width="34" alt="React"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss/E63946" width="32" alt="Tailwind CSS"/>
+<img src="https://cdn.simpleicons.org/tailwindcss/C4C0BA" width="34" alt="Tailwind CSS"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/html5/E63946" width="32" alt="HTML"/>
+<img src="https://cdn.simpleicons.org/html5/C4C0BA" width="34" alt="HTML"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/css/E63946" width="32" alt="CSS"/>
+<img src="https://cdn.simpleicons.org/css/C4C0BA" width="34" alt="CSS"/>
 
 <br><br>
 
@@ -186,40 +216,58 @@ More projects, experiments and unfinished ideas live here.
 
 <br><br><br>
 
-<sub>D A T A B A S E S &nbsp; & &nbsp; T O O L S</sub>
+<sub>D A T A B A S E S</sub>
 
 <br><br>
 
-<img src="https://cdn.simpleicons.org/mongodb/A3A3A3" width="30" alt="MongoDB"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mysql/A3A3A3" width="30" alt="MySQL"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/git/A3A3A3" width="30" alt="Git"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/github/A3A3A3" width="30" alt="GitHub"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postman/A3A3A3" width="30" alt="Postman"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vercel/A3A3A3" width="30" alt="Vercel"/>
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/render/A3A3A3" width="30" alt="Render"/>
+<img src="https://cdn.simpleicons.org/mongodb/D6B894" width="34" alt="MongoDB"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/mysql/D6B894" width="34" alt="MySQL"/>
 
 <br><br>
 
-<sub>MongoDB &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; ChromaDB &nbsp; · &nbsp; Git &nbsp; · &nbsp; GitHub &nbsp; · &nbsp; Postman &nbsp; · &nbsp; Vercel &nbsp; · &nbsp; Render</sub>
+<sub>MongoDB &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; ChromaDB</sub>
+
+<br><br><br>
+
+<sub>T O O L S &nbsp; &amp; &nbsp; P L A T F O R M S</sub>
+
+<br><br>
+
+<img src="https://cdn.simpleicons.org/git/C4C0BA" width="32" alt="Git"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/github/C4C0BA" width="32" alt="GitHub"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postman/C4C0BA" width="32" alt="Postman"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vercel/C4C0BA" width="32" alt="Vercel"/>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/render/C4C0BA" width="32" alt="Render"/>
+
+<br><br>
+
+<sub>Git &nbsp; · &nbsp; GitHub &nbsp; · &nbsp; Postman &nbsp; · &nbsp; Vercel &nbsp; · &nbsp; Render</sub>
+
+<br><br><br>
+
+<sub>✧ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✧</sub>
 
 </div>
 
-<br><br>
+<br>
 
-## ☾ &nbsp; Problem Solving
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=21&duration=1&pause=10000&color=D6B894&vCenter=true&repeat=false&width=500&height=45&lines=P+R+O+B+L+E+M+++S+O+L+V+I+N+G" alt="Problem Solving"/>
+
+<sub>03 &nbsp; / &nbsp; Consistency, algorithms and everyday problem solving.</sub>
+
+<br>
 
 <div align="center">
 
 <br>
 
 <a href="https://leetcode.com/u/siddartha30/">
-<img width="32" src="https://cdn.simpleicons.org/leetcode/E63946" alt="LeetCode"/>
+<img src="https://cdn.simpleicons.org/leetcode/D6B894" width="35" alt="LeetCode"/>
 </a>
 
 <h3>LeetCode</h3>
@@ -229,27 +277,33 @@ More projects, experiments and unfinished ideas live here.
 <br><br>
 
 <a href="https://leetcode.com/u/siddartha30/">
-<img width="78%" src="https://leetcard.jacoblin.cool/siddartha30?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" alt="LeetCode Statistics"/>
+<img width="80%" src="https://leetcard.jacoblin.cool/siddartha30?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=18" alt="LeetCode Statistics and Heatmap"/>
 </a>
 
 <br><br>
 
 [View LeetCode Profile ↗](https://leetcode.com/u/siddartha30/)
 
+<br><br><br>
+
+<sub>✧ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp; · &nbsp;&nbsp;&nbsp; ✧</sub>
+
 <br><br>
 
-✧ &nbsp;&nbsp; · &nbsp;&nbsp; ✦ &nbsp;&nbsp; · &nbsp;&nbsp; ✧
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=400&size=18&duration=4500&pause=5000&color=D6B894&center=true&vCenter=true&width=650&height=50&lines=Somewhere+between+lines+of+code+and+distant+galaxies." alt="Somewhere between lines of code and distant galaxies."/>
 
 <br><br>
 
-*Somewhere between lines of code and distant galaxies.*
+<sub>SIDDARTHA RAVULA</sub>
 
 <br>
 
-<sub>SIDDARTHA RAVULA &nbsp; / &nbsp; EARTH &nbsp; / &nbsp; MILKY WAY</sub>
+<sub>EARTH &nbsp; / &nbsp; SOLAR SYSTEM &nbsp; / &nbsp; MILKY WAY</sub>
 
-<br>
+<br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:171717,75:500808,100:DC2626&height=90&section=footer"/>
+<sub>DESIGNED WITH CURIOSITY &nbsp; ✦ &nbsp; ALWAYS A WORK IN PROGRESS</sub>
+
+<br><br>
 
 </div>
